@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1",
+    "title": "Refund Policy",
+    "content": "Customers can request a full refund within 30 days of purchase if the item is unused and in original condition."
+  },
+  {
+    "id": "2",
+    "title": "Shipping Policy",
+    "content": "Orders are shipped within 3 to 5 business days. Delivery time depends on the customer location."
+  },
+  {
+    "id": "3",
+    "title": "Return Policy",
+    "content": "Products can be returned within 15 days. The product must not be damaged and should include original packaging."
+  },
+  {
+    "id": "4",
+    "title": "Customer Support",
+    "content": "Customer support is available 24/7 through email and live chat."
+  },
+  {
+    "id": "5",
+    "title": "Warranty Policy",
+    "content": "All electronic products come with a one-year warranty covering manufacturing defects."
+  }
+]
